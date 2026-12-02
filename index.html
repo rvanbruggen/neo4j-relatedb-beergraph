@@ -38,8 +38,11 @@
         <p class="sub">A beer recommender and sommelier running entirely in your browser on <a href="https://relatedb.ai/" target="_blank" rel="noopener">relate</a>, the embedded graph database, compiled to WebAssembly.</p>
       </div>
     </div>
-    <div class="status" id="status" aria-live="polite">
-      <span class="pill" id="pill-engine">starting engine…</span>
+    <div class="head-side">
+      <a class="sibling" data-fam="blue" href="https://rvanbruggen.github.io/neo4j-relatedb-readgraph/" title="The sister project: ten years of reading as a graph, also on relate">Also try the ReadGraph <span aria-hidden="true">→</span></a>
+      <div class="status" id="status" aria-live="polite">
+        <span class="pill" id="pill-engine">starting engine…</span>
+      </div>
     </div>
   </header>
 
@@ -242,6 +245,7 @@
           <p>Back in 2013 I took the Wikipedia list of Belgian beers and loaded it into a very simple graph: beers, breweries, beer types and alcohol percentages. That's it. And yet - it turned out to be a wonderful way to show people how connected data lets you spot patterns that you would never see in a table. I have shown that demo to so many people over the years, and even told the story on stage at Monki Gras (that's the video on this page).</p>
           <p>The BeerGraph kept coming back, too: in Neo4j Bloom, with the security features of Neo4j 4.0, and in yet another way of importing that Wikipedia page. All of those articles are listed below.</p>
           <p>So when Neo4j launched <a href="https://relatedb.ai/" target="_blank" rel="noopener">relate</a> - an embedded graph database for agents that even runs inside your browser as WebAssembly - I really could not resist. How hard could it be to put the whole BeerGraph in a browser tab? This page is the result: no server, no install, just relate running in a Web Worker and keeping its data in your browser's own storage. On top of the classic graph recommendations I added vector similarity, a path finder and a little sommelier agent that uses the graph as its memory. I built it together with Claude Code for the <a href="https://relate.devpost.com/" target="_blank" rel="noopener">Relate by Neo4j Hackathon</a>, and it was tons of fun.</p>
+          <p>And then I couldn't stop: the same recipe also works for books. The <a href="https://rvanbruggen.github.io/neo4j-relatedb-readgraph/" target="_blank" rel="noopener">ReadGraph</a> turns ten years of my Goodreads library into a graph, with a librarian agent instead of a sommelier. Both live behind their own door on <a href="https://graphs.bruggen.com/" target="_blank" rel="noopener">graphs.bruggen.com</a>.</p>
           <p>Hope you enjoy it as much as I did - and please, drink responsibly!</p>
           <p class="signoff">Cheers<br />Rik</p>
         </div>
@@ -270,6 +274,8 @@
           <ul class="links">
             <li><a href="https://personal.bruggen.com/" target="_blank" rel="noopener">personal.bruggen.com</a><span>my website: blog, podcast, books and projects</span></li>
             <li><a href="https://www.linkedin.com/in/rikvanbruggen" target="_blank" rel="noopener">LinkedIn</a><span>linkedin.com/in/rikvanbruggen</span></li>
+            <li><a href="https://rvanbruggen.github.io/neo4j-relatedb-readgraph/" target="_blank" rel="noopener">ReadGraph</a><span>the sister project: ten years of reading as a graph, on relate</span></li>
+            <li><a href="https://graphs.bruggen.com/" target="_blank" rel="noopener">graphs.bruggen.com</a><span>both graphs, two doors</span></li>
             <li><a href="https://github.com/rvanbruggen/neo4j-relatedb-beergraph" target="_blank" rel="noopener">This project on GitHub</a><span>source code, setup instructions and changelog (Apache-2.0)</span></li>
           </ul>
         </div>
@@ -281,6 +287,7 @@
       Engine: <a href="https://relatedb.ai/" target="_blank" rel="noopener">relate</a> (Apache-2.0). After the original Neo4j beer graph demo by Rik Van Bruggen.
       <span class="version" id="app-version"></span>
       <br />An independent project for the <a href="https://relate.devpost.com/" target="_blank" rel="noopener">Relate by Neo4j Hackathon</a>, not endorsed by Neo4j. Source on <a href="https://github.com/rvanbruggen/neo4j-relatedb-beergraph" target="_blank" rel="noopener">GitHub</a>.
+      <br />One of <a href="https://graphs.bruggen.com/">two graphs</a>: see also the <a href="https://rvanbruggen.github.io/neo4j-relatedb-readgraph/">ReadGraph</a>.
     </footer>
   </main>
 
