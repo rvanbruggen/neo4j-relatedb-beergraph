@@ -1,6 +1,6 @@
 # Belgian Beer Graph on relate
 
-**Version:** 1.5.1 · [Changelog](CHANGELOG.md) · [Live demo](https://rvanbruggen.github.io/neo4j-relatedb-beergraph/)
+**Version:** 1.5.2 · [Changelog](CHANGELOG.md) · [Live demo](https://graphs.bruggen.com/beergraph/)
 
 A browser-only remake of the classic Neo4j Belgian beer graph demo, running on
 [relate](https://relatedb.ai/), Neo4j's embedded graph database for agents,
@@ -60,7 +60,7 @@ used here only to name the product the project is built on.
 
 ## Running it
 
-**Quickest:** open the [live demo](https://rvanbruggen.github.io/neo4j-relatedb-beergraph/)
+**Quickest:** open the [live demo](https://graphs.bruggen.com/beergraph/)
 in Chrome (or another Chromium-based browser). Nothing to install, no account
 needed. The first visit imports the beer list into relate in under a second;
 later visits reopen it from OPFS.

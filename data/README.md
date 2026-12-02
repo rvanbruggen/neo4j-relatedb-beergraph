@@ -25,7 +25,7 @@ It was made with app 1.3.1 on relate 1.2.0 (154 KB on disk, 1.8 MB unpacked).
 
 ## Load it
 
-1. Open the [live demo](https://rvanbruggen.github.io/neo4j-relatedb-beergraph/)
+1. Open the [live demo](https://graphs.bruggen.com/beergraph/)
    (or `npm run dev`) in Chrome.
 2. Go to *Data & storage* → *Upload database file…* and pick
    `data/beergraph.relate`.
