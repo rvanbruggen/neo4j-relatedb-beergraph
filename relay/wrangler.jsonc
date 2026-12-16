@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "graphs-ai-relay",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  // Failed requests show up in the dashboard. The relay never logs questions or addresses.
+  "observability": { "enabled": true },
+  "durable_objects": { "bindings": [{ "name": "QUOTA", "class_name": "Quota" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Quota"] }],
+  // The OpenRouter key is NOT here: it is the Worker secret OPENROUTER_API_KEY.
+  "vars": {
+    "MODEL": "z-ai/glm-5.3-flash",
+    "FALLBACK_MODEL": "anthropic/claude-haiku-5.5",
+    "ALLOWED_ORIGINS": "https://graphs.bruggen.com,https://rvanbruggen.github.io",
+    // Per UTC day. One question takes several requests, one per round of graph lookups.
+    "QUESTIONS_PER_VISITOR": "10",
+    "REQUESTS_PER_VISITOR": "80",
+    "QUESTIONS_TOTAL": "150",
+    "REQUESTS_TOTAL": "1000"
+  }
+}
