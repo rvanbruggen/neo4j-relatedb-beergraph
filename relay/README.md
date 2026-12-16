@@ -9,9 +9,9 @@ The key is a Worker secret: it is never in the page or in this repository.
 
 - **Only these two agents.** The model, the instructions, the tools and the
   maximum answer length are set here. Whatever else a page sends is ignored.
-- **A daily allowance** (UTC days), set in `wrangler.jsonc`: per visitor 10
-  questions and 80 requests, and in total 150 questions and 1,000 requests. The
-  allowance is shared by both apps. One question takes several requests.
+- **A daily allowance** (UTC days), set in `wrangler.jsonc`: per visitor 25
+  questions and 200 requests, and in total 150 questions and 1,000 requests. The
+  allowance is shared by both apps, and by everyone on the same internet connection. One question takes several requests.
 - **Only our sites**, through `ALLOWED_ORIGINS`. Browsers respect this. A script
   can fake it, which is why the allowance and the key's credit limit matter.
 - **Credit limit.** Set one on the OpenRouter key, with a monthly or daily reset.

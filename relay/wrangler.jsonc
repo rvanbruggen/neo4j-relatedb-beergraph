@@ -13,8 +13,8 @@
     "FALLBACK_MODEL": "anthropic/claude-haiku-5.5",
     "ALLOWED_ORIGINS": "https://graphs.bruggen.com,https://rvanbruggen.github.io",
     // Per UTC day. One question takes several requests, one per round of graph lookups.
-    "QUESTIONS_PER_VISITOR": "10",
-    "REQUESTS_PER_VISITOR": "80",
+    "QUESTIONS_PER_VISITOR": "25",
+    "REQUESTS_PER_VISITOR": "200",
     "QUESTIONS_TOTAL": "150",
     "REQUESTS_TOTAL": "1000"
   }

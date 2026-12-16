@@ -109,7 +109,7 @@ export default {
     });
     if (!verdict.ok) {
       return verdict.reason === 'visitor'
-        ? fail(429, 'visitor-limit', 'You have used your free questions for today. Come back tomorrow, or use your own API key.')
+        ? fail(429, 'visitor-limit', 'You have used your free questions for today. The Beer Graph and the ReadGraph share one daily allowance per internet connection. Come back tomorrow, or use your own API key.')
         : fail(429, 'total-limit', 'Today’s free questions are all used up. Come back tomorrow, or use your own API key.');
     }
 
