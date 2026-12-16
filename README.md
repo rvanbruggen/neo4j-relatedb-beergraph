@@ -23,8 +23,8 @@ used here only to name the product the project is built on.
   - *Vector neighbours*: relate's built-in vector index over a small "taste vector".
   - A force-directed view of the beer's neighbourhood.
 - **Sommelier**: an optional LLM agent. With your own Anthropic API key (Claude
-  Haiku 5.5 by default), or a few free questions a day when the
-  [relay](relay/README.md) is switched on, it answers questions by calling
+  Haiku 5.5 by default), or a few free questions a day through the
+  [relay](relay/README.md), it answers questions by calling
   tools that run Cypher on the local graph. It writes your likes and its
   conversations back into the graph, so it remembers you after a reload. Each
   tool call shows the Cypher it ran and how long relate took.
@@ -91,10 +91,11 @@ then open *My taste*. On *Path finder*, connect two beers (for example *Duvel*
 and *Orval*). Every panel has a *show Cypher* link with the exact query and how
 many milliseconds relate took.
 
-**The sommelier is optional.** It needs an Anthropic API key, which the visitor
-pastes into the page (calls are billed to that key, and Haiku 5.5, the cheapest
-model, is the default). Free questions without a key need the
-[relay](relay/README.md) and its address in `src/relay.ts`. Every other feature works without a key and without any
+**The sommelier is optional.** Visitors get a few free questions a day through the
+[relay](relay/README.md), from `graphs.bruggen.com` and the GitHub Pages copy only.
+Anywhere else, such as a local copy, or for more questions, paste an Anthropic API
+key into the page (calls are billed to that key, and Haiku 5.5, the cheapest model,
+is the default). Every other feature works without a key and without any
 LLM.
 
 Pushing to `main` deploys to GitHub Pages through `.github/workflows/deploy.yml`.
@@ -180,7 +181,7 @@ file format.
   Wikipedia parser and the tests, directed and reviewed by the author, who
   chose the features, the design and the data model.
 - In the app, the optional sommelier calls the Claude API (Claude Haiku 5.5 by
-  default) with tools that query relate. Free questions, when switched on, use
+  default) with tools that query relate. Free questions use
   GLM 5.3 Flash through OpenRouter.
 
 **Earlier work.** The idea is a remake of the author's own Belgian beer graph

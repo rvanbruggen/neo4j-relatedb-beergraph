@@ -32,7 +32,7 @@ providers that do not collect prompts (`data_collection: deny`).
 3. After the first deploy: **Settings → Variables and Secrets → Add**, type
    *Secret*, name `OPENROUTER_API_KEY`, and paste the key there.
 4. Put the Worker's address (`https://graphs-ai-relay.<account>.workers.dev/`) in
-   `RELAY_URL` in `src/relay.ts` of both app repositories. While it is empty,
+   `RELAY_URL` in `src/relay.ts` of both app repositories. If it is empty,
    the apps only work with the visitor's own key.
 
 With Node installed, `npx wrangler deploy` and
