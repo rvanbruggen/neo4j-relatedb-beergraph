@@ -680,6 +680,8 @@ const applyKey = () => {
   chatEmptyState();
   // The model choice only applies to your own key: the relay picks its own model.
   modelSelect.hidden = !sommelier.ownKey && sommelier.ready;
+  // The full explanation sits in the folded key settings, so keep the gist by the question box.
+  $('#free-note').hidden = sommelier.ownKey || !sommelier.ready;
   // Mobile: once the agent can answer, fold the key settings into one line.
   $('#tab-sommelier').classList.toggle('has-key', sommelier.ready);
   updateKeyToggle();
